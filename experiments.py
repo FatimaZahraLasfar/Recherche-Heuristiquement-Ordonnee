@@ -21,7 +21,7 @@ from matplotlib.colors import ListedColormap, LinearSegmentedColormap
 from collections import defaultdict
 import os
 
-FIG_DIR = "D:\ENSET\S1\AI\Recherche Heuristiquement Ordonnée"
+FIG_DIR = 'D:\ENSET\S1\AI\Recherche Heuristiquement Ordonnée\\figures'
 os.makedirs(FIG_DIR, exist_ok=True)
 
 # ══════════════════════════════════════════════════════════════════════════════
